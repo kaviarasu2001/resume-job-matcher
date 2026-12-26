@@ -27,3 +27,12 @@ streamlit run app.py
 
 ## Tech
 Python, sentence-transformers, pypdf, Streamlit
+## Demo
+
+**Best case: a posting that matches the resume**
+![Best fit result](demo_best_fit.png)
+
+**Worst case: an unrelated sales posting**
+![Worst fit result](demo_worst_fit.png)
+
+Both postings were written by me as test examples.
