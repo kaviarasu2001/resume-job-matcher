@@ -2,7 +2,7 @@
 
 Paste a job posting and upload a resume to see which requirements the resume covers, the least covered requirements, and which common skills are missing.
 
-**Live demo:** YOUR-LIVE-LINK
+**Live demo:** (https://kaviarasu-resume-job-matcher.streamlit.app/)
 
 ## How it works
 1. The resume and posting are split into lines.
